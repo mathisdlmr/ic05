@@ -1,0 +1,27 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# Secrets locaux
+.env
+
+# Données volumineuses (régénérées via `make scrape-liens` / `make scrape-films`)
+data/raw/
+*.sqlite
+*.sqlite3
+
+# Sorties générées par la phase d'analyse
+output/figures/*
+output/network/*
+output/resultats.json
+!output/figures/.gitkeep
+!output/network/.gitkeep
+
+# Notebooks : garder le .ipynb mais pas les checkpoints
+.ipynb_checkpoints/
+
+# Divers
+.DS_Store

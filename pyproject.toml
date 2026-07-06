@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ic05"
+version = "2.0.0"
+description = "Pipeline de collecte, nettoyage et analyse de données Letterboxd (UV IC05)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    "selenium>=4.20",
+    "psycopg2-binary>=2.9",
+    "SQLAlchemy>=2.0",
+    "python-dotenv>=1.0",
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "statsmodels>=0.14",
+    "networkx>=3.2",
+    "python-louvain>=0.16",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "plotly>=5.20",
+    "pyvis>=0.3.2",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "jupyterlab>=4.1",
+]
+
+[project.scripts]
+ic05 = "ic05.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
